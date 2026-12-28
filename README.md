@@ -1,3 +1,20 @@
+<div align="center">
+
+# Get Started with Smart Contract Audit
+
+**A practical roadmap to becoming a smart contract auditor.**
+
+<img alt="topic" src="https://img.shields.io/badge/topic-smart-contract-audit-064e3b?style=flat-square">
+<img alt="maintainer" src="https://img.shields.io/badge/maintainer-Dea%20Saka%20Kurnia%20Putra-0f766e?style=flat-square">
+<img alt="stars" src="https://img.shields.io/github/stars/DSKPutra/Get-Started-with-Smart-Contract-Audit?style=flat-square&color=facc15">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/DSKPutra/Get-Started-with-Smart-Contract-Audit?style=flat-square">
+
+Maintained by [Dea Saka Kurnia Putra](https://github.com/DSKPutra) - AI Security & Blockchain - [PutraTalks](https://putratalks.vercel.app/)
+
+</div>
+
+---
+
 # How to get started as a smart contract auditor
 
 Becoming a smart contract auditor can be daunting if you don't know where to start. The truth is you don't have to come from a super technical background to become a smart contract auditor. The eye for detecting where things can go wrong is a strongsuit most auditors have to foresee vulnerabilities that can graduate to detrimental attacks. Here is a concise repo of auditing resources from Youtube videos, articles, docs, and excerpts to get you started on your bug hunting journey. Please share. Let's make Web3 a safer place. </br>
